@@ -91,10 +91,16 @@ frontend-musica/
 ├── index.html
 ├── package-lock.json
 ├── package.json
+<<<<<<< HEAD
 └── vite.config.js
 
  README.md
 
+=======
+├── README.md
+└── vite.config.js
+
+>>>>>>> 0e85ac5acecb53ad7841f5845832d202765e3c4f
 ## Laboratorio 1: Autenticación OAuth 2.0
 
 ### Objetivo
@@ -231,4 +237,8 @@ Cerrar sesión desde el navbar.
 
 ## Video de Exposición
 
+<<<<<<< HEAD
 (Aun en proceso)
+=======
+(Aun en proceso)
+>>>>>>> 0e85ac5acecb53ad7841f5845832d202765e3c4f
