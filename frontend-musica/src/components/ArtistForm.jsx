@@ -50,7 +50,7 @@ import './ArtistForm.css';
         try {
         const data = { name, genre, country, bio };
         if (picture) {
-            data.picture = picture; // Ya es base64
+            data.picture = picture; 
         }
 
         if (isEdit) {

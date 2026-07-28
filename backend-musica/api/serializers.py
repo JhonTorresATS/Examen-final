@@ -11,7 +11,7 @@ class AlbumSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Album
-        fields = ['id', 'title', 'genre', 'release_date', 'picture', 'picture_url', 'artist', 'artist_name']  # 👈 AÑADIR 'artist_name'
+        fields = ['id', 'title', 'genre', 'release_date', 'picture', 'picture_url', 'artist', 'artist_name'] 
 
     def validate_picture(self, value):
         if value and not isinstance(value, str):

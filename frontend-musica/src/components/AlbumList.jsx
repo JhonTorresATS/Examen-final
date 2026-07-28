@@ -85,7 +85,7 @@ import './AlbumList.css';
                         <Chip label={`🎵 ${album.genre}`} size="small" sx={{ backgroundColor: '#333', color: 'white' }} />
                         <Chip label={`📅 ${album.release_date}`} size="small" sx={{ backgroundColor: '#333', color: 'white' }} />
                     </div>
-                        Artista: {album.artist_name}  {/* 👈 CAMBIA A artist_name */}
+                        Artista: {album.artist_name}
                     <div className="album-actions">
                         <IconButton onClick={() => navigate(`/albums/edit/${album.id}`)} sx={{ color: '#1976d2' }}>
                         <EditIcon />
