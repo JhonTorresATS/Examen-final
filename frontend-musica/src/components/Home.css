@@ -1,0 +1,126 @@
+/* Contenedor principal */
+.home-container {
+margin-top: 2rem;
+padding: 0 1rem;
+}
+
+/* Encabezado */
+.home-header {
+text-align: center;
+margin-bottom: 3rem;
+}
+
+.home-header h1 {
+font-size: 2.5rem;
+font-weight: bold;
+color: #1976d2;
+}
+
+.home-header p {
+color: #aaa;
+font-size: 1.2rem;
+}
+
+/* Sección de tarjetas */
+.home-section {
+margin-bottom: 3rem;
+}
+
+.home-section h2 {
+font-size: 1.8rem;
+font-weight: bold;
+color: #1976d2;
+margin-bottom: 1.5rem;
+}
+
+/* Grid de tarjetas */
+.home-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+gap: 1.5rem;
+}
+
+/* Tarjeta individual */
+.home-card {
+background-color: #0d0d0d;
+color: white;
+border-radius: 12px;
+border: 1px solid #1976d2;
+padding: 1rem;
+display: flex;
+flex-direction: column;
+transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.home-card:hover {
+transform: scale(1.03);
+box-shadow: 0 8px 24px rgba(25, 118, 210, 0.4);
+}
+
+/* Imagen */
+.home-card-image {
+width: 100%;
+height: 150px;
+object-fit: cover;
+border-radius: 8px;
+margin-bottom: 0.75rem;
+}
+
+/* Nombre */
+.home-card-title {
+font-size: 1.2rem;
+font-weight: bold;
+margin-bottom: 0.3rem;
+}
+
+/* Chips (género, país, fecha) */
+.home-card-chips {
+display: flex;
+flex-wrap: wrap;
+gap: 0.4rem;
+margin: 0.5rem 0 1rem 0;
+}
+
+.home-chip {
+background-color: #1976d2;
+color: white;
+padding: 0.2rem 0.6rem;
+border-radius: 16px;
+font-size: 0.75rem;
+font-weight: 500;
+}
+
+.home-chip-secondary {
+background-color: #333;
+color: white;
+padding: 0.2rem 0.6rem;
+border-radius: 16px;
+font-size: 0.75rem;
+font-weight: 500;
+}
+
+/* Botón */
+.home-card-button {
+margin-top: auto;
+align-self: flex-start;
+background-color: transparent;
+border: 1px solid #1976d2;
+color: #1976d2;
+padding: 0.3rem 1rem;
+border-radius: 20px;
+font-size: 0.8rem;
+cursor: pointer;
+transition: background-color 0.2s, color 0.2s;
+}
+
+.home-card-button:hover {
+background-color: #1976d2;
+color: #0d0d0d;
+}
+
+/* Mensaje cuando no hay datos */
+.home-empty {
+text-align: center;
+color: #888;
+margin-top: 2rem;
+}
