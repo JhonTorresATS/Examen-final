@@ -7,10 +7,10 @@ padding: 20px 0;
 
 /* Título */
 .artist-list-title {
-color: white;
+font-size: 2.5rem;
 font-weight: bold;
+color: #1976d2;
 }
-
 /* Grid contenedor de tarjetas */
 .artist-grid {
 display: grid;
@@ -63,7 +63,7 @@ margin-bottom: 4px;
 
 /* Contenedor de chips (género, país) */
 .artist-chips {
-display: flex;
+display: -webkit-flex;
 flex-wrap: wrap;
 gap: 6px;
 margin: 8px 0 12px 0;

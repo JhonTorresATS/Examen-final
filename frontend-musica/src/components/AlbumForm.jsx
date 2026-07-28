@@ -106,7 +106,7 @@ import './AlbumForm.css';
                 required
                 />
                 <TextField
-                label="Fecha de lanzamiento"
+                label=""
                 type="date"
                 fullWidth
                 margin="normal"

@@ -82,7 +82,7 @@ import './ArtistList.css';
                     )}
                     <h3 className="artist-name">{artist.name}</h3>
                     <div className="artist-chips">
-                        <Chip label={`🎸 ${artist.genre}`} size="small" sx={{ backgroundColor: '#1976d2', color: 'white' }} />
+                        <Chip label={`🎸 ${artist.genre}`} size="small" sx={{ backgroundColor: '#333', color: 'white' }} />
                         <Chip label={`🌍 ${artist.country}`} size="small" sx={{ backgroundColor: '#333', color: 'white' }} />
                     </div>
                     <p className="artist-bio">{artist.bio}</p>
